@@ -46,23 +46,9 @@
               "icon": "lucide-file",
               "title": "Член Алого Дозора"
             }
-          },
-          {
-            "id": "47924e8022ec9ea5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "conflict-files-obsidian-git.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "conflict-files-obsidian-git"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -208,10 +194,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "47924e8022ec9ea5",
+  "active": "119cdbc4ab5923df",
   "lastOpenFiles": [
-    "Книга Правил/Персонажи/Дополнительные классы/Член Алого Дозора.md",
     "conflict-files-obsidian-git.md",
+    "Книга Правил/Персонажи/Дополнительные классы/Член Алого Дозора.md",
     "ДЛЯ ИГРОКОВ/Чистяков Антон/Тредувин/Дневник.md",
     "ДЛЯ ИГРОКОВ/Чистяков Антон/Тредувин",
     "ДЛЯ ИГРОКОВ/Чистяков Антон",
